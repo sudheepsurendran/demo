@@ -1,2 +1,1 @@
-web: java -Dserver.port=5000 -jar dempapi-0.0.1-SNAPSHOT.jar
-
+web: java -Dserver.port=5000 -Dspring.profiles.active=prod -jar demo-0.0.1-SNAPSHOT.jar

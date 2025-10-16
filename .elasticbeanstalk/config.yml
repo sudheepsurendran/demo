@@ -1,9 +1,12 @@
 branch-defaults:
   feature/demoapplication:
     environment: demapi-env
+environment-defaults:
+  demapi-env:
+    branch: null
+    repository: null
 global:
   application_name: ebdemo
-  branch: null
   default_ec2_keyname: ec2testing
   default_platform: Corretto 17 running on 64bit Amazon Linux 2023
   default_region: us-east-1
@@ -12,6 +15,5 @@ global:
   platform_name: null
   platform_version: null
   profile: null
-  repository: null
   sc: git
   workspace_type: Application

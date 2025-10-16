@@ -67,8 +67,12 @@
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <mainClass>com.example.demo.DemoApplication</mainClass>
+                </configuration>
             </plugin>
         </plugins>
+        <finalName>demo-0.0.1-SNAPSHOT</finalName>
     </build>
 
 </project>
